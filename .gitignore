@@ -1,0 +1,7 @@
+frontend/node_modules/
+frontend/dist/
+
+backend/.env
+backend/logs/
+backend/storage/
+

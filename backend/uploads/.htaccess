@@ -1,0 +1,7 @@
+# prevent executing scripts
+<FilesMatch "\.(php|phtml|php3|php4|pl|py|jsp|asp|htm|shtml|sh)$">
+  Deny from all
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>
